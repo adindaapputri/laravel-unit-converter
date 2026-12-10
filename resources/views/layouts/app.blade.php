@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Unit Converter — Aplikasi Konversi Satuan')</title>
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    <title>@yield('title', 'Unit Converter â€” Aplikasi Konversi Satuan')</title>
+    <link rel="stylesheet" href="{{ asset('build/assets/app-BL6HotwU.css') }}">
     @stack('styles')
 </head>
 <body>
